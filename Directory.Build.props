@@ -2,7 +2,7 @@
   <PropertyGroup>
     <Authors>rHX</Authors>
     <Company>rHX</Company>
-    <Product>messaging-client</Product>
+    <Product>MessagingClient</Product>
     <RepositoryUrl>https://github.com/rickebo-com/messaging-client</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PackageProjectUrl>https://github.com/rickebo-com/messaging-client</PackageProjectUrl>
