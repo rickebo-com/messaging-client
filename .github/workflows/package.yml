@@ -76,12 +76,12 @@ jobs:
       - name: Restore
         shell: pwsh
         run: |
-          dotnet restore "src/rHXLib/messaging-client.csproj"
+          dotnet restore "src/MessagingClient/MessagingClient.csproj"
 
       - name: Pack (Release)
         shell: pwsh
         run: |
-          dotnet pack "src/rHXLib/messaging-client.csproj" -c Release -o "$env:GITHUB_WORKSPACE\artifacts" -p:PackageVersion="${{ needs.decide-version.outputs.version }}" -p:ContinuousIntegrationBuild=true -p:IncludeSymbols=true -p:SymbolPackageFormat=snupkg
+          dotnet pack "src/MessagingClient/MessagingClient.csproj" -c Release -o "$env:GITHUB_WORKSPACE\artifacts" -p:PackageVersion="${{ needs.decide-version.outputs.version }}" -p:ContinuousIntegrationBuild=true -p:IncludeSymbols=true -p:SymbolPackageFormat=snupkg
 
       - name: Configure NuGet source (GitHub Packages)
         shell: pwsh

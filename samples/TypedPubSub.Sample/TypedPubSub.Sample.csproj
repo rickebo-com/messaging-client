@@ -8,7 +8,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\src\rHXLib\messaging-client.csproj" />
+    <ProjectReference Include="..\..\src\MessagingClient\MessagingClient.csproj" />
   </ItemGroup>
 
   <ItemGroup>

@@ -1,5 +1,5 @@
 using Microsoft.Extensions.DependencyInjection;
-using rHXLib;
+using MessagingClient;
 
 var services = new ServiceCollection()
     .AddRhxLib(o =>

@@ -16,15 +16,15 @@ jobs:
         with:
           dotnet-version: '8.0.x'
       - name: Restore
-        run: dotnet restore messaging-client.sln
+        run: dotnet restore MessagingClient.sln
       - name: Build
-        run: dotnet build messaging-client.sln -c Release --no-restore
+        run: dotnet build MessagingClient.sln -c Release --no-restore
       - name: Test (Linux)
         if: runner.os == 'Linux'
-        run: dotnet test messaging-client.sln -c Release -f net8.0 --no-build --logger 'trx;LogFileName=test-results.trx'
+        run: dotnet test MessagingClient.sln -c Release -f net8.0 --no-build --logger 'trx;LogFileName=test-results.trx'
       - name: Test (Windows)
         if: runner.os == 'Windows'
-        run: dotnet test messaging-client.sln -c Release --no-build --logger 'trx;LogFileName=test-results.trx'
+        run: dotnet test MessagingClient.sln -c Release --no-build --logger 'trx;LogFileName=test-results.trx'
       - name: Upload Test Results
         if: always()
         uses: actions/upload-artifact@v4
