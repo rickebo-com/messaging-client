@@ -1,4 +1,4 @@
-## rHXLib
+## messaging-client
 
 Typed publish/subscribe client for rHX2 topics over WebSockets. Supports pluggable serialization (JSON by default) and a token auth chain:
 
@@ -8,7 +8,7 @@ Typed publish/subscribe client for rHX2 topics over WebSockets. Supports pluggab
 
 ### Install
 
-This repository builds a `netstandard2.0` library. It works in .NET Framework 4.6.1+ and modern .NET.
+Install the `messaging-client` NuGet package. Its assembly and C# namespace remain `rHXLib`. The library targets `netstandard2.0` and works in .NET Framework 4.6.1+ and modern .NET.
 
 ### Quick start
 

@@ -1,4 +1,4 @@
-name: Package rHXLib
+name: Package messaging-client
 
 on:
   push:
@@ -106,7 +106,7 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ needs.decide-version.outputs.versionTag }}
-          name: rHXLib ${{ needs.decide-version.outputs.versionTag }}
+          name: messaging-client ${{ needs.decide-version.outputs.versionTag }}
           draft: false
           prerelease: false
           body_path: ${{ runner.temp }}/CHANGELOG.rHXLib.md
