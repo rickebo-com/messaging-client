@@ -6,6 +6,7 @@
 
   <PropertyGroup>
     <AssemblyName>rHXLib</AssemblyName>
+    <PackageId>messaging-client</PackageId>
     <RootNamespace>rHXLib</RootNamespace>
     <Description>Typed publish/subscribe client for rHX2 topics with pluggable serialization and token-based auth.</Description>
     <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
