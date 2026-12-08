@@ -5,11 +5,11 @@ VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{4A45E79A-750E-4609-95C1-B5937D602604}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "rHXLib", "src\rHXLib\rHXLib.csproj", "{BB73CD4B-4519-4E77-9579-38336B7A2A93}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "messaging-client", "src\rHXLib\messaging-client.csproj", "{BB73CD4B-4519-4E77-9579-38336B7A2A93}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{94DD30FC-AA63-40CD-8272-16973211ED26}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "rHXLib.Tests", "tests\rHXLib.Tests\rHXLib.Tests.csproj", "{F8883662-23F1-4964-B312-7DF7B68471B9}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "messaging-client-tests", "tests\rHXLib.Tests\messaging-client-tests.csproj", "{F8883662-23F1-4964-B312-7DF7B68471B9}"
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "samples", "samples", "{BB0D4D8B-14F1-4995-B7D6-E2FB0DB4AD89}"
 EndProject

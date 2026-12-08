@@ -10,7 +10,7 @@ permissions:
   packages: write
 
 concurrency:
-  group: rhxlib-publish-${{ github.ref }}
+  group: messaging-client-publish-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -46,16 +46,16 @@ jobs:
         id: notes
         shell: bash
         run: |
-          out="${{ github.workspace }}/CHANGELOG.rHXLib.md"
+          out="${{ github.workspace }}/CHANGELOG.messaging-client.md"
           rm -f "$out"
-          docker run --pull always --rm -u "$(id -u):$(id -g)" -v "${{ github.workspace }}:/repo" -w "/repo" convco/convco:latest changelog --unreleased "${{ steps.setver.outputs.version }}" -m 1 -n -o "/repo/CHANGELOG.rHXLib.md"
+          docker run --pull always --rm -u "$(id -u):$(id -g)" -v "${{ github.workspace }}:/repo" -w "/repo" convco/convco:latest changelog --unreleased "${{ steps.setver.outputs.version }}" -m 1 -n -o "/repo/CHANGELOG.messaging-client.md"
           test -f "$out" || { echo 'Failed to generate changelog'; exit 1; }
           echo "path=$out" >> "$GITHUB_OUTPUT"
 
       - name: Upload changelog artifact
         uses: actions/upload-artifact@v4
         with:
-          name: rhxlib-changelog
+          name: messaging-client-changelog
           path: ${{ steps.notes.outputs.path }}
 
   pack-publish:
@@ -76,12 +76,12 @@ jobs:
       - name: Restore
         shell: pwsh
         run: |
-          dotnet restore "src/rHXLib/rHXLib.csproj"
+          dotnet restore "src/rHXLib/messaging-client.csproj"
 
       - name: Pack (Release)
         shell: pwsh
         run: |
-          dotnet pack "src/rHXLib/rHXLib.csproj" -c Release -o "$env:GITHUB_WORKSPACE\artifacts" -p:PackageVersion="${{ needs.decide-version.outputs.version }}" -p:ContinuousIntegrationBuild=true -p:IncludeSymbols=true -p:SymbolPackageFormat=snupkg
+          dotnet pack "src/rHXLib/messaging-client.csproj" -c Release -o "$env:GITHUB_WORKSPACE\artifacts" -p:PackageVersion="${{ needs.decide-version.outputs.version }}" -p:ContinuousIntegrationBuild=true -p:IncludeSymbols=true -p:SymbolPackageFormat=snupkg
 
       - name: Configure NuGet source (GitHub Packages)
         shell: pwsh
@@ -99,7 +99,7 @@ jobs:
       - name: Download changelog artifact
         uses: actions/download-artifact@v4
         with:
-          name: rhxlib-changelog
+          name: messaging-client-changelog
           path: ${{ runner.temp }}
 
       - name: Create GitHub Release
@@ -109,7 +109,7 @@ jobs:
           name: messaging-client ${{ needs.decide-version.outputs.versionTag }}
           draft: false
           prerelease: false
-          body_path: ${{ runner.temp }}/CHANGELOG.rHXLib.md
+          body_path: ${{ runner.temp }}/CHANGELOG.messaging-client.md
           files: |
             artifacts/*.nupkg
 

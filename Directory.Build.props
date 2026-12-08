@@ -2,10 +2,10 @@
   <PropertyGroup>
     <Authors>rHX</Authors>
     <Company>rHX</Company>
-    <Product>rHXLib</Product>
-    <RepositoryUrl>https://github.com/Rickebo/rHXLib</RepositoryUrl>
+    <Product>messaging-client</Product>
+    <RepositoryUrl>https://github.com/rickebo-com/messaging-client</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
-    <PackageProjectUrl>https://github.com/Rickebo/rHXLib</PackageProjectUrl>
+    <PackageProjectUrl>https://github.com/rickebo-com/messaging-client</PackageProjectUrl>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
     <PackageReadmeFile>README.md</PackageReadmeFile>

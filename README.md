@@ -8,7 +8,7 @@ Typed publish/subscribe client for rHX2 topics over WebSockets. Supports pluggab
 
 ## Install
 
-Install the `messaging-client` NuGet package. Its assembly and C# namespace remain `rHXLib`. The library targets `netstandard2.0` and works in .NET Framework 4.6.1+ and modern .NET.
+Install the `messaging-client` NuGet package. Its assembly is `messaging-client.dll`; existing C# namespaces remain `rHXLib`. The library targets `netstandard2.0` and works in .NET Framework 4.6.1+ and modern .NET.
 
 The package is published to the [rickebo-com GitHub Packages feed](https://github.com/orgs/rickebo-com/packages). Add `https://nuget.pkg.github.com/rickebo-com/index.json` as a NuGet source with package read access, then install `messaging-client`.
 
@@ -51,9 +51,9 @@ public record MyEvent { public string Id { get; init; } = string.Empty; }
 Install the .NET 8 SDK, then run:
 
 ```sh
-dotnet restore rHXLib.sln
-dotnet build rHXLib.sln --configuration Release --no-restore
-dotnet test rHXLib.sln --configuration Release --framework net8.0 --no-build
+dotnet restore messaging-client.sln
+dotnet build messaging-client.sln --configuration Release --no-restore
+dotnet test messaging-client.sln --configuration Release --framework net8.0 --no-build
 ```
 
 The library source is in `src/rHXLib`, tests in `tests/rHXLib.Tests`, and a sample client in `samples/TypedPubSub.Sample`. Merges to `main` publish the NuGet package with GitHub Actions.

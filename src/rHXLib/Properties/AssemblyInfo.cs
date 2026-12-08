@@ -1,4 +1,4 @@
 using System.Runtime.CompilerServices;
 
-[assembly: InternalsVisibleTo("rHXLib.Tests")]
+[assembly: InternalsVisibleTo("messaging-client-tests")]
 
