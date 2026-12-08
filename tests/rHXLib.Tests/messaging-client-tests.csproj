@@ -23,7 +23,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\src\rHXLib\rHXLib.csproj" />
+    <ProjectReference Include="..\..\src\rHXLib\messaging-client.csproj" />
   </ItemGroup>
 
 </Project>
